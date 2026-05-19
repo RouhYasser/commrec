@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHOP.CO | سلة المشتريات</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo"><a href="index.html" style="text-decoration:none; color:black;">SHOP.CO</a></div>
+        <nav class="nav-links"><a href="category.html">العودة للتسوق ⬅️</a></nav>
+    </header>
+
+    <section class="cart-page-container">
+        <h2>سلة المشتريات الخاصة بك</h2>
+        
+        <div class="cart-page-layout">
+            <div class="cart-items-wrapper" id="cartPageList">
+                </div>
+            
+            <div class="order-summary-card">
+                <h3>ملخص الطلب</h3>
+                <hr>
+                <div class="summary-row"><span>المجموع الفرعي</span><span id="subTotal">$0</span></div>
+                <div class="summary-row"><span>خصم المنتج (-20%)</span><span style="color:red;" id="discountAmount">-$0</span></div>
+                <div class="summary-row"><span>رسوم التوصيل</span><span>$15</span></div>
+                <hr>
+                <div class="summary-row total-row"><span>الإجمالي الكلي</span><span id="finalTotal">$0</span></div>
+                <button class="btn-main" style="width:100%; margin-top:20px;" onclick="alert('تمت عملية الشراء بنجاح!')">الانتقال إلى الدفع 💳</button>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

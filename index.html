@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHOP.CO | متجر الملابس العصري</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="top-banner">
+        <p>سجل الآن واحصل على 20% خصم على طلبك الأول! <a href="#">سجل الآن</a></p>
+        <span class="close-banner" onclick="this.parentElement.style.display='none'">×</span>
+    </div>
+
+    <header class="navbar">
+        <div class="logo">SHOP.CO</div>
+        <nav class="nav-links">
+            <a href="#">تسوق</a>
+            <a href="#">على التنزيلات</a>
+            <a href="#">وصلنا حديثاً</a>
+            <a href="#">الماركات</a>
+        </nav>
+        <div class="search-bar">
+            <input type="text" placeholder="ابحث عن منتجاتك...">
+            <span class="search-icon">🔍</span>
+        </div>
+        <div class="nav-icons">
+            <div class="cart-icon-container" onclick="toggleCart()">
+                <span class="icon-item">🛒</span>
+                <span class="cart-badge" id="cartBadge">0</span>
+            </div>
+            <span class="icon-item">👤</span>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>اعثر على الملابس التي تناسب أسلوبك</h1>
+            <p>تصفح تشكيلتنا المتنوعة من الملابس المصممة بعناية لتبرز تميزك وتلبي كافة الأذواق.</p>
+            <button class="btn-main">تسوق الآن</button>
+
+            <div class="stats-container">
+                <div class="stat-item">
+                    <h3>+200</h3>
+                    <p>ماركة عالمية</p>
+                </div>
+                <div class="stat-item">
+                    <h3>+2,000</h3>
+                    <p>منتج عالي الجودة</p>
+                </div>
+                <div class="stat-item">
+                    <h3>+30,000</h3>
+                    <p>عميل سعيد</p>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image-box">
+            <div class="avatar-placeholder">✨ الموضة العصرية ✨</div>
+        </div>
+    </section>
+
+    <section class="brands-bar">
+        <span>VERSACE</span>
+        <span>ZARA</span>
+        <span>GUCCI</span>
+        <span>PRADA</span>
+        <span>Calvin Klein</span>
+    </section>
+
+    <section class="products-section">
+        <h2 class="section-title">وصلنا حديثاً</h2>
+        
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="product-img-holder">👕</div>
+                <div class="product-info">
+                    <h3>تيشيرت كاجوال مريح</h3>
+                    <div class="rating">⭐⭐⭐⭐☆ 4.5</div>
+                    <div class="price-box">
+                        <span class="current-price">$120</span>
+                    </div>
+                    <button class="btn-add-cart" onclick="addToCart('تيشيرت كاجوال مريح', 120)">إضافة للسلة</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-img-holder">👔</div>
+                <div class="product-info">
+                    <h3>قميص كلاسيك مخطط</h3>
+                    <div class="rating">⭐⭐⭐⭐⭐ 5.0</div>
+                    <div class="price-box">
+                        <span class="current-price">$180</span>
+                    </div>
+                    <button class="btn-add-cart" onclick="addToCart('قميص كلاسيك مخطط', 180)">إضافة للسلة</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-img-holder">👖</div>
+                <div class="product-info">
+                    <h3>بنطال جينز ضيق (Slim)</h3>
+                    <div class="rating">⭐⭐⭐⭐☆ 4.0</div>
+                    <div class="price-box">
+                        <span class="current-price">$210</span>
+                        <span class="old-price">$260</span>
+                        <span class="discount">-20%</span>
+                    </div>
+                    <button class="btn-add-cart" onclick="addToCart('بنطال جينز ضيق', 210)">إضافة للسلة</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="side-cart" id="sideCart">
+        <div class="cart-header">
+            <h3>سلة المشتريات</h3>
+            <span class="close-cart" onclick="toggleCart()">×</span>
+        </div>
+        <div class="cart-items" id="cartItemsList">
+            <p class="empty-msg">السلة فارغة حالياً.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="total-box">
+                <span>المجموع الإجمالي:</span>
+                <span id="cartTotal">$0</span>
+            </div>
+            <button class="btn-checkout">إتمام الشراء</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
